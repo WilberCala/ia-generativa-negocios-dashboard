@@ -1,0 +1,134 @@
+{
+  "corpus": {
+    "articulos": 897,
+    "fuente": "Scopus",
+    "anios": [
+      2023,
+      2026
+    ],
+    "fecha_exportacion": "2026-11-19",
+    "articulos_in_press": 79
+  },
+  "serie": {
+    "observado": {
+      "2023": 22,
+      "2024": 88,
+      "2025": 245,
+      "2026": 542
+    },
+    "ajustado_2026": 612.477,
+    "factor_anualizacion": 1.13,
+    "crecimiento_veces": {
+      "2024": 4.0,
+      "2025": 2.784,
+      "2026": 2.5
+    }
+  },
+  "pronostico": {
+    "escenario_base": "Amortiguado (log-cuadrático)",
+    "validacion_error_pct": {
+      "Exponencial (log-lineal)": 41.8,
+      "Amortiguado (log-cuadrático)": -22.485,
+      "Poisson GLM (ML)": 26.02,
+      "Random Forest (ML)": -68.425
+    },
+    "escenarios": {
+      "Exponencial (log-lineal)": {
+        "2027": {
+          "p5": 1082.95,
+          "mediana": 2041.0,
+          "p95": 3763.1
+        },
+        "2028": {
+          "p5": 2634.95,
+          "mediana": 6136.5,
+          "p95": 13787.25
+        }
+      },
+      "Amortiguado (log-cuadrático)": {
+        "2027": {
+          "p5": 407.0,
+          "mediana": 1136.5,
+          "p95": 2988.1
+        },
+        "2028": {
+          "p5": 209.95,
+          "mediana": 1691.0,
+          "p95": 12755.8
+        }
+      }
+    },
+    "prob_mas_de_1000_en_primer_anio": {
+      "Exponencial (log-lineal)": 0.959,
+      "Amortiguado (log-cuadrático)": 0.711
+    }
+  },
+  "sentimiento": {
+    "distribucion_pct": {
+      "Positivo": 83.7,
+      "Neutro": 6.6,
+      "Negativo": 9.7
+    },
+    "promedio_estrellas": 3.796,
+    "promedio_por_anio": {
+      "2023": 3.73,
+      "2024": 3.94,
+      "2025": 3.89,
+      "2026": 3.73
+    },
+    "kruskal_wallis_p": 0.004,
+    "spearman_estrellas_citas": {
+      "rho": 0.111,
+      "p": 0.001
+    }
+  },
+  "citas": {
+    "pct_sin_citas": 42.5,
+    "media": 7.68,
+    "mediana": 1.0,
+    "maximo": 283,
+    "mejor_pdf": "Lognormal",
+    "prob_pct_alcanzar": {
+      "10": 17.391,
+      "50": 4.013
+    }
+  },
+  "mapa_tematico": {
+    "language model": "motor",
+    "artificial intelligence": "emergente o en declive",
+    "decision making": "emergente o en declive",
+    "enterprise resource management": "nicho",
+    "natural language processing systems": "básico",
+    "intelligent agents": "motor"
+  },
+  "red_palabras_clave": {
+    "1": [
+      "language model",
+      "large language model",
+      "large language models",
+      "semantics",
+      "knowledge management"
+    ],
+    "2": [
+      "artificial intelligence",
+      "enterprise resource management",
+      "generative ai",
+      "information management",
+      "information use"
+    ],
+    "3": [
+      "decision making",
+      "intelligent agents",
+      "behavioral research",
+      "multi agent systems",
+      "decision support systems"
+    ],
+    "4": [
+      "natural language processing systems",
+      "learning systems",
+      "computational linguistics",
+      "machine learning",
+      "article"
+    ]
+  }
+}
