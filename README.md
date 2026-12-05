@@ -143,7 +143,20 @@ Los números entre corchetes (por ejemplo, [2], [6]) remiten a los artículos de
 | LLM: cuadro de interpretación estratégica | Página 1 y 2 de `outputs/dashboard.pdf`; texto en `outputs/interpretacion_llm.txt` (se genera en la Parte 4 con GPU) |
 | GitHub: repositorio público con README | Este repositorio |
 
-## 10. Referencias principales
+## 10. Uso de herramientas de inteligencia artificial
+
+En este proyecto se usó IA generativa de dos maneras distintas.
+
+**1. Como componente del análisis (requisito de la guía).** El notebook ejecuta el modelo de lenguaje Qwen2.5-3B-Instruct para generar una interpretación estratégica de los gráficos, y el modelo BERT multilingüe `nlptown/bert-base-multilingual-uncased-sentiment` para calificar el sentimiento de los resúmenes. La respuesta original de Qwen se conserva sin cambios en `outputs/analisis_llm.txt`. El texto que aparece en el dashboard (`outputs/interpretacion_llm.txt`) fue revisado y corregido manualmente tras contrastarlo con los datos: se corrigieron el escenario de pronóstico, la descripción de la tendencia del sentimiento y la sección de límites, y se añadieron las citas a los artículos.
+
+**2. Como apoyo en el desarrollo y la redacción.** Se usó un asistente de IA generativa (Claude, de Anthropic) para estructurar el flujo analítico, escribir el código del notebook, redactar borradores del marco teórico (`docs/marco_teorico.md`), del README y de la tabla de estrategias y KPIs, y revisar el texto generado por Qwen. Se definió el tema y el corpus (Fase 3), ejecutó el notebook en Google Colab con GPU T4 y revisó los resultados.
+
+**Verificación.** Las cifras del dashboard provienen de la ejecución del notebook sobre los datos incluidos en este repositorio. Los textos generados con IA se contrastaron con esas cifras.
+
+**Alcance.** Los modelos de lenguaje pueden cometer errores, especialmente uno pequeño como Qwen de 3.000 millones de parámetros. Por eso su texto se trata como borrador y no como resultado: las cifras y conclusiones del proyecto son las que salen del código y de los datos.
+Cómo agregarla
+
+## 11. Referencias principales
 
 Aria, M., y Cuccurullo, C. (2017). bibliometrix: An R-tool for comprehensive science mapping analysis. *Journal of Informetrics, 11*(4), 959-975.
 
